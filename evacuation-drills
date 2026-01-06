@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fire Drill Protocol Infographic</title>
+    <style>
+        :root {
+            --primary-red: #d32f2f;
+            --safety-green: #388e3c;
+            --caution-orange: #f57c00;
+            --dark-blue: #1a237e;
+            --light-gray: #f4f4f9;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .infographic {
+            background: white;
+            width: 100%;
+            max-width: 800px;
+            border-top: 10px solid var(--primary-red);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        header {
+            background-color: var(--dark-blue);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .section {
+            padding: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        h2 {
+            color: var(--dark-blue);
+            border-left: 5px solid var(--primary-red);
+            padding-left: 15px;
+            margin-top: 0;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .card-system {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 15px;
+        }
+        .card {
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            width: 25%;
+        }
+        .red { background-color: var(--primary-red); }
+        .green { background-color: var(--safety-green); }
+        .orange { background-color: var(--caution-orange); }
+        
+        .responsibility-box {
+            background-color: var(--light-gray);
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #ccc;
+        }
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+            .card-system { flex-direction: column; gap: 10px; }
+            .card { width: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="infographic">
+    <header>
+        <h1>FIRE DRILL OPERATION</h1>
+        <p>Essential Procedures & Safety Expectations</p>
+    </header>
+
+    <div class="section">
+        <h2>1. Chain of Command</h2>
+        [cite_start]<p>Administrators are assigned to specific areas[cite: 2]. [cite_start]Responsibility follows the listed order; if lead #1 is absent, duties shift to #2[cite: 3, 4].</p>
+        <div class="responsibility-box">
+            [cite_start]<strong>Note:</strong> Area 3 does not begin with a building lead[cite: 2].
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Communication & Reporting</h2>
+        <div class="grid">
+            <div>
+                <strong>Immediate Actions:</strong>
+                <ul>
+                    [cite_start]<li>Turn on black walkie-talkie[cite: 6].</li>
+                    [cite_start]<li>Check all classroom cards[cite: 7].</li>
+                    [cite_start]<li>Gather staff in one place for accurate counting[cite: 18].</li>
+                </ul>
+            </div>
+            <div>
+                <strong>Reporting Status:</strong>
+                [cite_start]<p>When the Coordinator calls, state your area status clearly[cite: 8].</p>
+                [cite_start]<p><em>"Area 1: All Green"</em> [cite: 9]</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Card Status Meanings</h2>
+        <div class="card-system">
+            <div class="card green">GREEN<br>All Clear</div>
+            <div class="card orange">ORANGE<br>Specific Status</div>
+            <div class="card red">RED<br>Missing Person</div>
+        </div>
+        [cite_start]<p style="margin-top:15px;"><strong>If NOT Green:</strong> You must report the classroom name and total number of students present[cite: 11, 12, 13]. [cite_start]Classrooms must raise a <strong>RED</strong> card if any staff member is missing[cite: 25].</p>
+    </div>
+
+    <div class="section">
+        <h2>4. Attendance Documentation</h2>
+        <ul>
+            [cite_start]<li>Record only staff and students <strong>physically present</strong> in your area[cite: 16, 17].</li>
+            [cite_start]<li>Faculty without students must report to their designated emergency locations[cite: 20].</li>
+            [cite_start]<li>In true emergencies, if cut off, report to the nearest area lead to be accounted for[cite: 22].</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        [cite_start]UPON COMPLETION: TURN IN ATTENDANCE SHEET TO THE FRONT DESK [cite: 27]
+    </div>
+</div>
+
+</body>
+</html>
